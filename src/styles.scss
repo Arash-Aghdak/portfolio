@@ -1,1 +1,59 @@
-/* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* --- Global design tokens --- */
+:root {
+  --brand: #0d6efd;        /* Bootstrap primary */
+  --brand-dark: #0b5ed7;
+  --text: #111827;         /* نزدیک به slate-900 */
+  --muted: #6b7280;        /* slate-500 */
+  --bg: #f8f9fa;           /* Bootstrap gray-100 */
+  --card: #ffffff;
+}
+
+/* --- Base --- */
+html, body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Links */
+a {
+  color: var(--brand);
+}
+a:hover {
+  color: var(--brand-dark);
+}
+
+/* Headings کمی جمع و جورتر */
+h1, h2, h3, h4 {
+  letter-spacing: -0.02em;
+}
+
+/* Optional: کمی گردتر و مدرن‌تر */
+.btn, .form-control, .card, .navbar, .dropdown-menu {
+  border-radius: 12px;
+}
+
+
+body {
+       background-color: #f8f9fa;
+        opacity: 1;
+ }
+
+html,
+body {
+    height: 100%;
+
+}
+
+body {
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+}

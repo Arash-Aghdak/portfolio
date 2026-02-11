@@ -1,0 +1,31 @@
+/* ================================
+   Hero
+================================ */
+
+.hero-image img {
+  max-height: 340px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-title {
+  font-size: clamp(28px, 4vw, 52px);
+  color: #233275d0;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.hero-actions {
+  margin-top: 12px;
+}
+
+/* ================================
+   Service cards (Skills section)
+================================ */
+
+.service-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+}

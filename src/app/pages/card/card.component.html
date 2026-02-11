@@ -1,0 +1,23 @@
+<div class="service-card h-100">
+
+  <div class="service-card__img">
+    <img
+      [src]="img"
+      [alt]="text || 'Service image'"
+      [title]="text || 'Service image'"
+    />
+  </div>
+
+  <p class="service-card__title mb-3">
+    {{ text }}
+  </p>
+
+  <a
+    class="button-85"
+    [routerLink]="link"
+    role="button"
+  >
+    MORE
+  </a>
+
+</div>

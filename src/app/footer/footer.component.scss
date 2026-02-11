@@ -1,0 +1,76 @@
+/* ================================
+   Main Footer
+================================ */
+.site-footer {
+  background: #d9deef; /* light indigo */
+  color: #111827;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Subtitle text */
+.footer-subtitle {
+  color: rgba(17, 24, 39, 0.7);
+}
+
+/* ================================
+   Social Icons
+================================ */
+.footer-social img {
+  opacity: 0.9;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.footer-social img:hover {
+  transform: translateY(-2px);
+  opacity: 1;
+}
+
+/* ================================
+   Footer Links
+================================ */
+.footer-links a {
+  color: #111827;
+  text-decoration: none;
+  font-size: 14px;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* ================================
+   Back To Top Button
+================================ */
+.back-to-top__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+
+  background: #ffffff;
+  cursor: pointer;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.back-to-top__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ================================
+   Bottom Copyright Bar
+================================ */
+.footer-bottom {
+  background: rgba(0, 0, 0, 0.03);
+  color: rgba(17, 24, 39, 0.7);
+  font-size: 13px;
+}

@@ -1,27 +1,101 @@
-# Portfolio
+# 🌐 Personal Portfolio – Arash Aghdak
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.0.2.
+This is my personal portfolio website built with **Angular** and **Bootstrap**.
 
-## Development server
+The project showcases my skills, services, and selected practice projects as a junior web developer.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+---
 
-## Code scaffolding
+## 🚀 Live Preview
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+*(Add later when deployed)*
+Example: https://your-portfolio-link.com
 
-## Build
+---
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## 🧰 Tech Stack
 
-## Running unit tests
+* Angular 16
+* TypeScript
+* Bootstrap 5
+* SCSS
+* HTML5
+* Responsive Design
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+---
 
-## Running end-to-end tests
+## 📂 Features
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+* Responsive layout (desktop & mobile)
+* Hero introduction section
+* Service cards with animations
+* Portfolio projects section
+* About Me page
+* Contact form
+* Reusable components (Header, Footer, Cards)
 
-## Further help
+---
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## 🖼️ Screenshots
+
+### Home Page
+
+*Add screenshot later*
+
+### Portfolio Page
+
+*Add screenshot later*
+
+---
+
+## 🛠️ Installation & Run
+
+```bash
+# Clone repository
+git clone https://github.com/your-username/portfolio.git
+
+# Enter project
+cd portfolio
+
+# Install dependencies
+npm install
+
+# Run dev server
+ng serve
+```
+
+Open: http://localhost:4200/
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+ ├── app/
+ │   ├── pages/
+ │   ├── components/
+ │   ├── header/
+ │   ├── footer/
+ │   └── card/
+ ├── assets/
+ └── styles/
+```
+
+---
+
+## 👨‍💻 Author
+
+**Arash Aghdak**
+Freelance Web Designer & Developer
+
+* LinkedIn: https://linkedin.com/in/arash-aghdak-21681a56
+* GitHub: https://github.com/Arash-Aghdak
+* Xing: https://www.xing.com/profile/Arash_Aghdak/cv
+
+---
+
+## 📌 Status
+
+Project completed as a personal practice & portfolio website.
+Future improvements may include backend integration and project case studies.

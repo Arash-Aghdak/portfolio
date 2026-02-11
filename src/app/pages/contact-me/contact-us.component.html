@@ -1,0 +1,65 @@
+<div class="cont1">
+    <app-text></app-text>
+    <div class="cont2">
+        <div class="cont3">
+            <img routerLink="/home" src="assets/img/contact-me.gif" alt="contact-me">
+            <div class="links">
+                <a href="https://www.facebook.com/arash.aghdak/">
+                    <img width="50" height="50" src="https://img.icons8.com/fluency/48/facebook-new.png"
+                        alt="facebook-new" />
+                </a>
+                <a href="https://twitter.com/a_aghdak">
+                    <img width="50" height="50" src="https://img.icons8.com/ios-filled/50/twitterx.png"
+                        alt="twitterx" />
+                </a>
+                <a href="https://www.instagram.com/arash.aghdak/">
+                    <img width="50" height="50" src="https://img.icons8.com/color/48/instagram-new--v1.png"
+                        alt="instagram-new--v1" />
+                </a>
+                <a href="https://web.telegram.org/">
+                    <img width="50" height="50" src="https://img.icons8.com/color/48/telegram-app--v1.png"
+                        alt="telegram-app--v1" />
+                </a>
+            </div>
+        </div>
+        <div class="cont4">
+            <div class="inhalt">
+                <div class="text">
+                    <p>Let's contact together!</p>
+                </div>
+                <div class="form">
+                    <form (ngSubmit)="submitForm()">
+                        <label for="name"> * Name: </label>
+                        <div class="input">
+                            <input type="text" id="name" [(ngModel)]="formData.name" name="name" required>
+                        </div>
+                        <label for="compname"> * Company Name: </label>
+                        <div class="input">
+                            <input type="text" id="compname" [(ngModel)]="formData.compname" name="compname" required>
+                        </div>
+                        <label for="email"> * E-Mail: </label>
+                        <div class="input">
+                            <input type="text" id="email" [(ngModel)]="formData.email" name="email" required>
+                        </div>
+
+                        <label for="phonenumber">* Phone Number: </label>
+                        <div>
+                            <input type="number" id="phonenumber" [(ngModel)]="formData.phonenumber" name="phonenumber"
+                                required>
+                        </div>
+
+                        <label for="message">Message: </label>
+                        <div>
+                            <textarea id="message" [(ngModel)]="formData.message" name="message" rows="4"
+                                required></textarea>
+                        </div>
+                        <div class="btn">
+                            <button routerLink="#" class="button-64" role="button"><span
+                                    class="text">SUBMIT</span></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

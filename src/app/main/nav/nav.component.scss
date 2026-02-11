@@ -1,0 +1,17 @@
+/* ================================
+   Navigation links
+================================ */
+.nav-link {
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+/* Active link highlight */
+.nav-link.active {
+  font-weight: 600;
+  opacity: 1;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  opacity: 0.85;
+}

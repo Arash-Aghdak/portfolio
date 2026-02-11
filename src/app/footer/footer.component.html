@@ -1,0 +1,79 @@
+
+<footer class="site-footer mt-5">
+
+  <div class="container py-4">
+    <div class="row align-items-center g-4">
+
+      <!-- Left: Logo + Title -->
+      <div class="col-12 col-lg-4 text-center text-lg-start">
+        <a routerLink="/home" class="footer-brand d-inline-flex align-items-center gap-2 text-decoration-none">
+          <img src="assets/img/logo3-1.png" alt="Arash logo" height="48" />
+        </a>
+
+        <div class="small footer-subtitle mt-2">
+          Freelance Web Designer & Developer
+        </div>
+      </div>
+
+      <!-- Center: Social icons -->
+      <div class="col-12 col-lg-4 text-center">
+        <div class="footer-social d-flex justify-content-center gap-3 flex-wrap">
+
+          <a href="https://www.xing.com/profile/Arash_Aghdak/cv" target="_blank" rel="noopener">
+            <img width="36" height="36"
+                 src="https://img.icons8.com/color/48/xing.png"
+                 alt="Xing" />
+          </a>
+
+          <a href="https://www.linkedin.com/in/arash-aghdak-21681a56/" target="_blank" rel="noopener">
+            <img width="36" height="36"
+                 src="https://img.icons8.com/color/48/linkedin.png"
+                 alt="LinkedIn" />
+          </a>
+
+          <a href="https://github.com/Arash-Aghdak/Arash-Aghdak" target="_blank" rel="noopener">
+            <img width="36" height="36"
+                 src="https://img.icons8.com/color/48/github--v1.png"
+                 alt="GitHub" />
+          </a>
+
+          <a href="https://stackoverflow.com/users/22240051/arash-aghdak" target="_blank" rel="noopener">
+            <img width="36" height="36"
+                 src="https://img.icons8.com/color/48/stackoverflow.png"
+                 alt="StackOverflow" />
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Right: Links + Back to top -->
+      <div class="col-12 col-lg-4 text-center text-lg-end">
+
+        <div class="footer-links d-flex justify-content-center justify-content-lg-end gap-3 flex-wrap mb-3">
+          <a routerLink="/about-me">About</a>
+          <a routerLink="/portfolio">Portfolio</a>
+          <a routerLink="/contact-me">Contact</a>
+        </div>
+
+        <button type="button"
+                class="back-to-top__btn"
+                (click)="scrollToTop()"
+                aria-label="Back to top">
+
+          <img width="22" height="22"
+               src="https://img.icons8.com/cute-clipart/64/sort-up.png"
+               alt="Back to top" />
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom text-center py-3">
+    © {{ currentYear }} Arash Aghdak — Freelance Web Designer & Developer
+  </div>
+
+</footer>
+

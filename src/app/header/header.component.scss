@@ -1,0 +1,18 @@
+/* ================================
+   Navbar base
+================================ */
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* ================================
+   Logo image
+================================ */
+.navbar-brand img {
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.navbar-brand img:hover {
+  transform: scale(1.05);
+}

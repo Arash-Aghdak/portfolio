@@ -1,0 +1,128 @@
+<div class="home-wrapper">
+
+  <!-- Hero -->
+  <section class="row align-items-center g-4 mb-5">
+
+    <!-- Image -->
+    <div class="col-12 col-lg-6">
+      <div class="rounded-4 overflow-hidden shadow-sm hero-image">
+        <img
+          class="img-fluid w-100"
+          src="assets/img/hero-image.jpg"
+          alt="Workspace"
+        />
+      </div>
+    </div>
+
+    <!-- Text -->
+    <div class="col-12 col-lg-6">
+      <h1 class="hero-title">
+        Web Developer
+      </h1>
+
+      <p class="lead text-secondary mb-4">
+        From idea to interface: I design and build user-friendly Angular applications.
+      </p>
+
+      <p class="text-secondary mb-4">
+        Based in NRW (Germany)
+      </p>
+
+      <div class="hero-actions d-flex gap-2">
+        <a class="btn btn-primary btn-lg" routerLink="/portfolio">
+          Portfolio
+        </a>
+
+        <a class="btn btn-outline-secondary btn-lg" routerLink="/contact-me">
+          Contact
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Services -->
+  <section class="mb-4">
+
+    <h2 class="h4 fw-semibold mb-3">
+      What I do
+    </h2>
+
+    <div class="row g-4">
+      <div
+        class="col-12 col-md-6 col-lg-3"
+        *ngFor="let i of [0,1,2,3]"
+      >
+        <app-card
+          class="w-100"
+          [img]="postImages[i]"
+          [text]="postTexts[i]"
+          [link]="postLink[i]"
+        >
+        </app-card>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Skills -->
+  <section class="mt-5">
+
+    <div class="d-flex justify-content-between align-items-end mb-3">
+      <div>
+        <div class="text-uppercase small text-secondary">
+          Skills
+        </div>
+
+        <h2 class="h3 fw-semibold mb-0">
+          Ways that I can help
+        </h2>
+      </div>
+
+      <a
+        class="btn btn-outline-secondary btn-sm"
+        routerLink="/contact-me"
+      >
+        Get in touch
+      </a>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-12 col-lg-6">
+        <div class="service-card p-3 p-md-4 h-100">
+          <img
+            class="img-fluid rounded-4 mb-3"
+            src="assets/img/portfolio-project-2.jpg"
+            alt="Web Development"
+          />
+          <h3 class="h5 fw-semibold">
+            Web Development
+          </h3>
+          <p class="text-secondary mb-0">
+            Responsive UI, modern layouts, and maintainable frontend code.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="service-card p-3 p-md-4 h-100">
+          <img
+            class="img-fluid rounded-4 mb-3"
+            src="assets/img/portfolio-project-3.jpg"
+            alt="Project Support"
+          />
+          <h3 class="h5 fw-semibold">
+            Project Support
+          </h3>
+          <p class="text-secondary mb-0">
+            Clear structure, planning, and clean implementation with a focus on delivery.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
